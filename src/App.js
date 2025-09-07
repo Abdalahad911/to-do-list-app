@@ -1,24 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import ToDoList from "./components/Todos";
+import { createTheme, ThemeProvider } from "@mui/material/styles";
+import { BrowserRouter } from "react-router-dom";
+// uuid
+// contexts
+import { TodosProvider } from "./Contexts/todosContext";
+
+import { ToastProvider } from "./Contexts/toastContext";
+const theme = createTheme({
+  typography: { fontFamily: "alex3" },
+  palette: {
+    primary: {
+      main: "#2196f3",
+      contrastText: "#fff"
+    },
+    secondry: {
+      main: "#ff5722"
+    }
+  }
+});
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <ThemeProvider theme={theme}>
+        <TodosProvider>
+          <div className="App">
+            <ToastProvider>
+              <ToDoList />
+            </ToastProvider>
+          </div>
+        </TodosProvider>
+      </ThemeProvider>
+    </BrowserRouter>
   );
 }
 

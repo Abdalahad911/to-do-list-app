@@ -1,38 +1,121 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(190, 89, 89),
+    rgba(43, 40, 40, 0.856)
+  );
+
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+@font-face {
+  font-family: alex;
+  src: url(../public/fonts/Alexandria-VariableFont_wght.ttf);
+  font-weight: 900;
+}
+@font-face {
+  font-family: alex2;
+  src: url(../public/fonts/Alexandria-VariableFont_wght.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: alex3;
+  src: url(../public/fonts/Alexandria-VariableFont_wght.ttf);
+  font-weight: 300;
+}
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  font-family: alex3 !important;
+  width: 100vw;
+  /* height: 100vh; */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+
+  text-align: center;
+  direction: rtl;
+}
+.main {
+  margin: 20px;
+}
+.divider {
+  position: relative;
+  top: 0px;
+}
+.buttonGroub {
+  direction: ltr;
+  /* margin-top: -30px; */
+}
+.buttonGroub .button {
+  font-family: alex2;
+  font-size: 13px;
+}
+.to-do {
+  display: flex;
+  margin: 20px 0 0;
+  background-color: #283593;
   color: white;
+  padding: 0px 10px;
+  border-radius: 5px;
+  padding: 20px 10px;
+  transition: 0.2s;
+  align-items: center;
 }
-
-.App-link {
-  color: #61dafb;
+.to-do:hover {
+  padding: 35px 10px;
+  box-shadow: 0px 7px 5px -2px rgb(94, 93, 93);
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.about-of-todo {
+  flex: 1;
+  text-align: start;
+}
+.about-of-todo p {
+  margin-top: 10px;
+  color: #d3cdcd;
+  font-size: 14px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 !important;
+}
+.icon {
+  padding: 5px;
+  border-radius: 50%;
+  border: 2px solid !important;
+  cursor: pointer;
+  margin: 0 !important;
+}
+.icon:not(:first-of-type) {
+  background-color: white;
+}
+.icon:hover {
+  background-color: #c3c3c3 !important;
+}
+.icon:first-of-type {
+  color: #8bc34a;
+  border-color: #8bc34a;
+}
+.icon:nth-of-type(2) {
+  border-color: #1769aa;
+  color: #1769aa;
+}
+.icon:last-of-type {
+  border-color: red;
+  color: red;
+}
+.make-to-do {
+  justify-content: space-between;
+  margin: 0;
+  margin-top: 20px;
+  gap: 10px;
+}
+.make-to-do .input {
+  flex: 1;
 }
