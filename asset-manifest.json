@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/to-do-list-app/static/css/main.7e37bb7b.css",
+    "main.js": "/to-do-list-app/static/js/main.ea3c2989.js",
+    "static/js/453.e968ff29.chunk.js": "/to-do-list-app/static/js/453.e968ff29.chunk.js",
+    "static/media/Alexandria-VariableFont_wght.ttf": "/to-do-list-app/static/media/Alexandria-VariableFont_wght.79eb854a436dbd1c2cdc.ttf",
+    "index.html": "/to-do-list-app/index.html",
+    "main.7e37bb7b.css.map": "/to-do-list-app/static/css/main.7e37bb7b.css.map",
+    "main.ea3c2989.js.map": "/to-do-list-app/static/js/main.ea3c2989.js.map",
+    "453.e968ff29.chunk.js.map": "/to-do-list-app/static/js/453.e968ff29.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7e37bb7b.css",
+    "static/js/main.ea3c2989.js"
+  ]
+}
